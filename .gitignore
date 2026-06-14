@@ -3,3 +3,5 @@ venv/
 __pycache__/
 *.pyc
 temp_resume.pdf
+data/job_description.txt
+data/resume.pdf
